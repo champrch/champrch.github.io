@@ -1059,3 +1059,24 @@ nav[data-toggle="toc"] {
     padding-top: 0.5rem;
   }
 }
+
+// Homepage section headings (Manuscripts, Conference Papers, Past Talks, Service):
+// a divider line under each heading, more space above it, less below.
+.section-title {
+  border-bottom: 1px solid var(--global-text-color-light);
+  padding-bottom: 0.4rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.section-title + .publications {
+  margin-top: 0.5rem;
+
+  // The first year label sits right under the heading's divider,
+  // so drop its own line and top spacing to avoid a double rule.
+  > h2.bibliography:first-child {
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+  }
+}

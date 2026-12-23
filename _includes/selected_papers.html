@@ -1,10 +1,10 @@
 
-          <h2>Manuscripts</h2>
+          <h2 class="section-title">Manuscripts</h2>
           <div class="publications">
             {% bibliography -f {{ site.scholar.bibliography }} --group_by none --query @*[selected=true, booktitle=Manuscript]* %}
           </div>
 
-          <h2>Conference Papers</h2>
+          <h2 class="section-title">Conference Papers</h2>
           <div class="publications">
             {% bibliography -f {{ site.scholar.bibliography }} --group_by year --query @*[selected=true, booktitle!=Manuscript]* %}
           </div>
